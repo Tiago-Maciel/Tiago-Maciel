@@ -67,3 +67,4 @@ Servidor caseiro com **Unraid** (VMs KVM e Docker), **TrueNAS** como armazenamen
 ### 📫 Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tiago-maciel-993213154/)
+[![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:tiagomaciel@hotmail.com.br)
