@@ -64,9 +64,6 @@ Servidor caseiro com **Unraid** (VMs KVM e Docker), **TrueNAS** como armazenamen
 
 ---
 
-### 📊 Estatísticas
+### 📫 Contato
 
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Tiago-Maciel&show_icons=true&count_private=true&hide_border=true&theme=transparent&locale=pt-br" alt="Estatísticas do GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tiago-Maciel&layout=compact&hide_border=true&theme=transparent&locale=pt-br" alt="Linguagens mais usadas" />
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tiago-maciel-993213154/)
